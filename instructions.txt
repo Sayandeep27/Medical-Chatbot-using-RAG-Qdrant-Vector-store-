@@ -1,0 +1,9 @@
+Open Docker dekstop
+
+docker start qdrant
+
+docker start qdrant
+
+http://localhost:6333
+
+uvicorn rag:app
